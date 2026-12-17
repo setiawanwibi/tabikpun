@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#C2185B"/>
+  <!-- Modern Geometric Siger Lampung Silhouette -->
+  <path d="M12 42L16 25L23 32L32 16L41 32L48 25L52 42H12Z" fill="#FFFFFF"/>
+  <!-- Gold Accent Base -->
+  <rect x="14" y="45" width="36" height="4" rx="2" fill="#FBBF24"/>
+  <!-- Center Crown Jewel -->
+  <circle cx="32" cy="34" r="3.2" fill="#C2185B"/>
+</svg>
