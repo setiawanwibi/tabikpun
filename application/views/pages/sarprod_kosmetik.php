@@ -10,7 +10,7 @@
 <div class="tp-panel">
   <h3 class="tp-panel-title">Input Data Sarprod Kosmetik</h3>
   <div style="max-width: 460px;">
-    <a href="#" class="btn btn-tp-primary w-100 py-2" title="Menunggu URL Google Sites">
+    <a href="https://docs.google.com/spreadsheets/d/1eLxhRxH933t_5ZKI66Y8NxWzsRAfPlVCq3Ps44I2ees/edit?gid=1155531205#gid=1155531205" class="btn btn-tp-primary w-100 py-2" title="Menunggu URL Google Sites">
       <i class="bi bi-file-earmark-spreadsheet me-1"></i>INPUT SARANA PRODUKSI KOSMETIK 2025 &amp; 2026
     </a>
   </div>
@@ -22,19 +22,24 @@
   <div class="row g-2">
     <?php
     $tiles = array(
-        array('label' => 'Pedoman CPKB', 'icon' => 'bi-journal-check'),
-        array('label' => 'Pedoman CPKB (yang lama)', 'icon' => 'bi-journal-bookmark'),
-        array('label' => 'Pedoman Pengawasan Kosmetik', 'icon' => 'bi-shield-check'),
-        array('label' => 'Pedoman TL OT/SK/Kos', 'icon' => 'bi-arrow-return-right'),
-        array('label' => 'Form Pemeriksaan Sarprod Kosmetik', 'icon' => 'bi-ui-checks'),
+        array('label' => 'Pedoman CPKB', 'url' => 'https://jdih.pom.go.id/download/rule/835/25/2019/Pedoman%20Cara%20Pembuatan%20Kosmetika%20yang%20Baik', 'icon' => 'bi-journal-check'),
+        array('label' => 'Pedoman CPKB (yang lama)', 'url' => 'https://jdih.pom.go.id/download/rule/835/25/2019/Pedoman%20Cara%20Pembuatan%20Kosmetika%20yang%20Baik', 'icon' => 'bi-journal-bookmark'),
+        array('label' => 'Pedoman Pengawasan Kosmetik', 'url' => 'https://standar-otskk.pom.go.id/storage/uploads/b20072a0-eb72-4d89-bbbe-fa4235496da0/PerBPOM-No.-12-Tahun-2023.pdf', 'icon' => 'bi-shield-check'),
+        array('label' => 'Pedoman TL OT/SK/Kos', 'url' => 'https://drive.google.com/drive/folders/1KAADciCCAzmgesGdHQSs0Kk5Vx1Qi0kD', 'icon' => 'bi-arrow-return-right'),
+        array('label' => 'Form Pemeriksaan Sarprod Kosmetik', 'url' => 'https://docs.google.com/document/d/1uz5q2PKyK-MWRlQfzrhO2_eX2ANhskrR/edit?rtpof=true&sd=true', 'icon' => 'bi-ui-checks'),
     );
     foreach ($tiles as $tile):
+      $has_url = !empty($tile['url']);
     ?>
       <div class="col-12 col-sm-6 col-lg-4">
-        <a href="#" title="Menunggu URL Google Sites" class="tp-tile-btn">
+        <a
+          href="<?= $has_url ? html_escape($tile['url']) : '#' ?>"
+          <?= $has_url ? 'target="_blank" rel="noopener noreferrer"' : 'title="Menunggu URL Google Sites"' ?>
+          class="tp-tile-btn"
+        >
           <span class="tp-tile-icon"><i class="bi <?= html_escape($tile['icon']) ?>"></i></span>
           <span class="tp-tile-label"><?= html_escape($tile['label']) ?></span>
-          <i class="bi bi-chevron-right tp-tile-arrow"></i>
+          <i class="bi <?= $has_url ? 'bi-box-arrow-up-right' : 'bi-chevron-right' ?> tp-tile-arrow"></i>
         </a>
       </div>
     <?php endforeach; ?>

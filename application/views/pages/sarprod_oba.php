@@ -11,12 +11,12 @@
   <h3 class="tp-panel-title">Input Data Sarprod OBA</h3>
   <div class="row g-2" style="max-width: 560px;">
     <div class="col-sm-6">
-      <a href="#" class="btn btn-tp-primary w-100 py-2" title="Menunggu URL Google Sites">
+      <a href="https://docs.google.com/spreadsheets/d/1eii4w3pkTo3g6-OhnzyKGl1LDLWT8KIt/edit?gid=2020803916#gid=2020803916" class="btn btn-tp-primary w-100 py-2" title="SARPROD OT 2025">
         <i class="bi bi-file-earmark-spreadsheet me-1"></i>INPUT SARPROD OT 2025
       </a>
     </div>
     <div class="col-sm-6">
-      <a href="#" class="btn btn-tp-primary w-100 py-2" title="Menunggu URL Google Sites">
+      <a href="https://docs.google.com/spreadsheets/d/1iJWWwKn6VUBTZmQ5Eai-PRMTofnWTdu21N_AOXgrehc/edit?gid=2020803916#gid=2020803916" class="btn btn-tp-primary w-100 py-2" title="SARPROD OT 2026">
         <i class="bi bi-file-earmark-spreadsheet me-1"></i>INPUT SARPROD OBA 2026
       </a>
     </div>
@@ -29,23 +29,28 @@
   <div class="row g-2">
     <?php
     $tiles = array(
-        array('label' => 'Target IKU (80%)', 'icon' => 'bi-bullseye'),
-        array('label' => 'Definisi Operasional IKU', 'icon' => 'bi-book'),
-        array('label' => 'Juklak Pemeriksaan OT/SK', 'icon' => 'bi-journal-check'),
-        array('label' => 'Pedoman TL OT/SK/Kos', 'icon' => 'bi-arrow-return-right'),
-        array('label' => 'Materi Zoom', 'icon' => 'bi-camera-video'),
-        array('label' => 'Anrisk Pusat', 'icon' => 'bi-shield-check'),
-        array('label' => 'Materi Pelatihan INSPEKTOR OBA', 'icon' => 'bi-easel'),
-        array('label' => 'BAP Sarprod OBA', 'icon' => 'bi-file-earmark-text'),
-        array('label' => 'e-book: Langkah Awal Memulai Usaha Obat Bahan Alam sampai Izin Edar', 'icon' => 'bi-book-half'),
+        array('label' => 'Target IKU (80%)', 'url' => 'https://docs.google.com/spreadsheets/u/0/d/1kGAQ-CdK6Klzxfy7TqAc6k_b9Ggvqgdv0Ras5ih_Q9I/htmlview#', 'icon' => 'bi-bullseye'),
+        array('label' => 'Definisi Operasional IKU', 'url' => 'https://docs.google.com/document/d/1sSO_hUxYxjw2wBLaQv_7S8ZkDBOGaUIL/edit', 'icon' => 'bi-book'),
+        array('label' => 'Juklak Pemeriksaan OT/SK', 'url' => 'https://drive.google.com/drive/folders/1KAADciCCAzmgesGdHQSs0Kk5Vx1Qi0kD', 'icon' => 'bi-journal-check'),
+        array('label' => 'Pedoman TL OT/SK/Kos', 'url' => 'https://drive.google.com/drive/folders/1KAADciCCAzmgesGdHQSs0Kk5Vx1Qi0kD', 'icon' => 'bi-arrow-return-right'),
+        array('label' => 'Materi Zoom', 'url' => 'https://drive.google.com/drive/folders/1NBeg3AqSkI3iQeWkMyw_52EIlcXN7jcc', 'icon' => 'bi-camera-video'),
+        array('label' => 'Anrisk Pusat', 'url' => 'https://bit.ly/FileRencanaInspeksiTahun2025', 'icon' => 'bi-shield-check'),
+        array('label' => 'Materi Pelatihan INSPEKTOR OBA', 'url' => 'https://drive.google.com/drive/folders/1PBbmr58g3FotDG-tuKthvN8a27wtZhWV', 'icon' => 'bi-easel'),
+        array('label' => 'BAP Sarprod OBA', 'url' => 'https://drive.google.com/drive/folders/1ruohlpk0eA5ngErH6WUpczKyqTut4vnF', 'icon' => 'bi-file-earmark-text'),
+        array('label' => 'e-book: Langkah Awal Memulai Usaha Obat Bahan Alam sampai Izin Edar', 'url' => 'https://pmpuotskk.pom.go.id/storage/informasipublik/Direktorat-PMPU-OTSKK-Langkah%20Awal%20Memulai%20Usaha%20Obat%20Bahan%20Alam%202026%20%287%20Mei%202026%29%20compress.pdf', 'icon' => 'bi-book-half'),
     );
     foreach ($tiles as $tile):
+      $has_url = !empty($tile['url']);
     ?>
       <div class="col-12 col-sm-6 col-lg-4">
-        <a href="#" title="Menunggu URL Google Sites" class="tp-tile-btn">
+        <a
+          href="<?= $has_url ? html_escape($tile['url']) : '#' ?>"
+          <?= $has_url ? 'target="_blank" rel="noopener noreferrer"' : 'title="Menunggu URL Google Sites"' ?>
+          class="tp-tile-btn"
+        >
           <span class="tp-tile-icon"><i class="bi <?= html_escape($tile['icon']) ?>"></i></span>
           <span class="tp-tile-label"><?= html_escape($tile['label']) ?></span>
-          <i class="bi bi-chevron-right tp-tile-arrow"></i>
+          <i class="bi <?= $has_url ? 'bi-box-arrow-up-right' : 'bi-chevron-right' ?> tp-tile-arrow"></i>
         </a>
       </div>
     <?php endforeach; ?>

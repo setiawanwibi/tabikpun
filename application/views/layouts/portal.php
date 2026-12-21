@@ -96,12 +96,15 @@ $is_pr_open = in_array($active, $program_review_items, TRUE);
                 <a href="<?= site_url('bisnis-proses/iklan') ?>" class="tp-nav-link <?= $active === 'iklan' ? 'active' : '' ?>"><span>Iklan</span></a>
               </li>
               <li class="tp-nav-item">
-                <a class="tp-nav-link" data-bs-toggle="collapse" href="#menuSppg" role="button" aria-expanded="<?= in_array($active, array('sppg','pendampingan-haccp-sppg','klb'), TRUE) ? 'true' : 'false' ?>">
-                  <span>SPPG</span>
-                  <i class="bi bi-chevron-right tp-nav-chevron"></i>
-                </a>
+                <div class="d-flex align-items-center">
+                  <a href="<?= site_url('bisnis-proses/sppg') ?>" class="tp-nav-link flex-grow-1 <?= $active === 'sppg' ? 'active' : '' ?>">
+                    <span>SPPG</span>
+                  </a>
+                  <button type="button" class="btn btn-link p-1 text-decoration-none tp-nav-link" data-bs-toggle="collapse" data-bs-target="#menuSppg" aria-expanded="<?= in_array($active, array('sppg','pendampingan-haccp-sppg','klb'), TRUE) ? 'true' : 'false' ?>" aria-label="Toggle submenu SPPG">
+                    <i class="bi bi-chevron-right tp-nav-chevron"></i>
+                  </button>
+                </div>
                 <ul class="collapse <?= in_array($active, array('sppg','pendampingan-haccp-sppg','klb'), TRUE) ? 'show' : '' ?> tp-submenu-l3" id="menuSppg">
-                  <li><a href="<?= site_url('bisnis-proses/sppg') ?>" class="tp-nav-link <?= $active === 'sppg' ? 'active' : '' ?>">Pengawasan SPPG</a></li>
                   <li><a href="<?= site_url('bisnis-proses/pendampingan-haccp-sppg') ?>" class="tp-nav-link <?= $active === 'pendampingan-haccp-sppg' ? 'active' : '' ?>">Pendampingan HACCP untuk SPPG</a></li>
                   <li><a href="<?= site_url('bisnis-proses/klb') ?>" class="tp-nav-link <?= $active === 'klb' ? 'active' : '' ?>">KLB</a></li>
                 </ul>
@@ -119,12 +122,15 @@ $is_pr_open = in_array($active, $program_review_items, TRUE);
                 <a href="<?= site_url('bisnis-proses/dak') ?>" class="tp-nav-link <?= $active === 'dak' ? 'active' : '' ?>"><span>DAK</span></a>
               </li>
               <li class="tp-nav-item">
-                <a class="tp-nav-link" data-bs-toggle="collapse" href="#menuIkuTl" role="button" aria-expanded="<?= in_array($active, array('iku-tl','monev-email'), TRUE) ? 'true' : 'false' ?>">
-                  <span>IKU TL</span>
-                  <i class="bi bi-chevron-right tp-nav-chevron"></i>
-                </a>
+                <div class="d-flex align-items-center">
+                  <a href="<?= site_url('bisnis-proses/iku-tl') ?>" class="tp-nav-link flex-grow-1 <?= $active === 'iku-tl' ? 'active' : '' ?>">
+                    <span>IKU TL</span>
+                  </a>
+                  <button type="button" class="btn btn-link p-1 text-decoration-none tp-nav-link" data-bs-toggle="collapse" data-bs-target="#menuIkuTl" aria-expanded="<?= in_array($active, array('iku-tl','monev-email'), TRUE) ? 'true' : 'false' ?>" aria-label="Toggle submenu IKU TL">
+                    <i class="bi bi-chevron-right tp-nav-chevron"></i>
+                  </button>
+                </div>
                 <ul class="collapse <?= in_array($active, array('iku-tl','monev-email'), TRUE) ? 'show' : '' ?> tp-submenu-l3" id="menuIkuTl">
-                  <li><a href="<?= site_url('bisnis-proses/iku-tl') ?>" class="tp-nav-link <?= $active === 'iku-tl' ? 'active' : '' ?>">Perhitungan IKU TL</a></li>
                   <li><a href="<?= site_url('bisnis-proses/monev-email') ?>" class="tp-nav-link <?= $active === 'monev-email' ? 'active' : '' ?>">Monev Email</a></li>
                 </ul>
               </li>

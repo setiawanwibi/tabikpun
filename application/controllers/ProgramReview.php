@@ -3,59 +3,39 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 
 class ProgramReview extends Auth_Controller
 {
-    private function _render_category($title, $lead, $active_menu, $actions = array())
-    {
-        $this->render_portal('pages/category', array(
-            'page_title'      => $title,
-            'eyebrow'         => 'Program Review',
-            'lead'            => $lead,
-            'active_menu'     => $active_menu,
-            'breadcrumb'      => array('Program Review', $title),
-            'spreadsheet_url' => NULL, // Kebutuhan Migrasi dari Google Sites
-            'actions'         => $actions,
-        ));
-    }
-
     public function money_bulanan()
     {
-        $this->_render_category(
-            'Monev Bulanan (Monev Kerjaan Perbulan)',
-            'Monitoring & Evaluasi pekerjaan bulanan serta referensi tarif transport (travel) luar kota tim inspeksi 2026.',
-            'money-bulanan',
-            array(
-                array('label' => 'PPT Monev Bulanan - Sipadupinter', 'url' => NULL),
-            )
-        );
+        $this->render_portal('pages/pr_money_bulanan', array(
+            'page_title'  => 'Monev Bulanan (Monev Kerjaan Perbulan)',
+            'active_menu' => 'money-bulanan',
+            'breadcrumb'  => array('Program Review', 'Monev Bulanan (Monev Kerjaan Perbulan)'),
+        ));
     }
 
     public function system_audit()
     {
-        $this->_render_category(
-            'System Audit',
-            'Informasi dan tautan Google Spreadsheet System Audit.',
-            'system-audit'
-        );
+        $this->render_portal('pages/pr_system_audit', array(
+            'page_title'  => 'System Audit',
+            'active_menu' => 'system-audit',
+            'breadcrumb'  => array('Program Review', 'System Audit'),
+        ));
     }
 
     public function document_review()
     {
-        $this->_render_category(
-            'Document Review',
-            'Informasi dan tautan Google Spreadsheet Document Review.',
-            'document-review',
-            array(
-                array('label' => 'SOP Review', 'url' => NULL),
-                array('label' => 'Risk Register Review', 'url' => NULL),
-            )
-        );
+        $this->render_portal('pages/pr_document_review', array(
+            'page_title'  => 'Document Review',
+            'active_menu' => 'document-review',
+            'breadcrumb'  => array('Program Review', 'Document Review'),
+        ));
     }
 
     public function management_review()
     {
-        $this->_render_category(
-            'Management Review',
-            'Informasi dan tautan Google Spreadsheet Management Review.',
-            'management-review'
-        );
+        $this->render_portal('pages/pr_management_review', array(
+            'page_title'  => 'Management Review',
+            'active_menu' => 'management-review',
+            'breadcrumb'  => array('Program Review', 'Management Review'),
+        ));
     }
 }

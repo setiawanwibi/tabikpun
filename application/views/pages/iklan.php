@@ -10,7 +10,7 @@
 <div class="tp-panel">
   <h3 class="tp-panel-title">Input Data Pengawasan Iklan</h3>
   <div style="max-width: 360px;">
-    <a href="#" class="btn btn-tp-primary w-100 py-2" title="Menunggu URL Google Sites">
+    <a href="https://drive.google.com/drive/folders/1pfk7TLnQu_MTg9RQ3yuL1DFYegDEEkvw" class="btn btn-tp-primary w-100 py-2" title="Menunggu URL Google Sites">
       <i class="bi bi-file-earmark-spreadsheet me-1"></i>Input Iklan
     </a>
   </div>
@@ -22,21 +22,26 @@
   <div class="row g-2">
     <?php
     $tiles = array(
-        array('label' => 'Regulasi Iklan OBA, SK dan Q', 'icon' => 'bi-journal-text'),
-        array('label' => 'Regulasi Iklan Kosmetik', 'icon' => 'bi-journal-text'),
-        array('label' => 'Regulasi Iklan Pangan', 'icon' => 'bi-journal-text'),
-        array('label' => 'Regulasi Iklan Obat', 'icon' => 'bi-journal-text'),
-        array('label' => 'Manual IKU awal 2025', 'icon' => 'bi-book'),
-        array('label' => 'IKU sesuai desk Renstra', 'icon' => 'bi-bullseye'),
-        array('label' => 'RHPK Iklan 2025', 'icon' => 'bi-file-earmark-spreadsheet'),
+        array('label' => 'Regulasi Iklan OBA, SK dan Q', 'url' => 'https://jdih.pom.go.id/download/rule/1450/34/2022/Peraturan%20Badan%20Pengawas%20Obat%20dan%20Makanan%20Nomor%2034%20Tahun%202022%20tentang%20Pengawasan%20Periklanan%20Obat%20Tradisional,%20Obat%20Kuasi,%20dan%20Suplemen%20Kesehatan', 'icon' => 'bi-journal-text'),
+        array('label' => 'Regulasi Iklan Kosmetik', 'url' => 'https://peraturan.bpk.go.id/Details/309969/peraturan-bpom-no-18-tahun-2024', 'icon' => 'bi-journal-text'),
+        array('label' => 'Regulasi Iklan Pangan', 'url' => 'https://peraturan.bpk.go.id/Details/181746/peraturan-bpom-no-6-tahun-2021', 'icon' => 'bi-journal-text'),
+        array('label' => 'Regulasi Iklan Obat', 'url' => 'https://peraturan.bpk.go.id/Details/181742/peraturan-bpom-no-2-tahun-2021', 'icon' => 'bi-journal-text'),
+        array('label' => 'Manual IKU awal 2025', 'url' => 'https://drive.google.com/drive/folders/1WK9lsUtGTYPQ4_aFr5Ye1_AVpRLskdEr', 'icon' => 'bi-book'),
+        array('label' => 'IKU sesuai desk Renstra', 'url' => 'https://drive.google.com/drive/folders/1r1Y-fXkYGzWDi0Vja3AqFcDkDkGiV9ga', 'icon' => 'bi-bullseye'),
+        array('label' => 'RHPK Iklan 2025', 'url' => 'https://docs.google.com/spreadsheets/d/1dt1-6-2kD9ajVduuaWwQfSrp2k5I2esI/edit?gid=844793287#gid=844793287', 'icon' => 'bi-file-earmark-spreadsheet'),
     );
     foreach ($tiles as $tile):
+      $has_url = !empty($tile['url']);
     ?>
       <div class="col-12 col-sm-6 col-lg-4">
-        <a href="#" title="Menunggu URL Google Sites" class="tp-tile-btn">
+        <a
+          href="<?= $has_url ? html_escape($tile['url']) : '#' ?>"
+          <?= $has_url ? 'target="_blank" rel="noopener noreferrer"' : 'title="Menunggu URL Google Sites"' ?>
+          class="tp-tile-btn"
+        >
           <span class="tp-tile-icon"><i class="bi <?= html_escape($tile['icon']) ?>"></i></span>
           <span class="tp-tile-label"><?= html_escape($tile['label']) ?></span>
-          <i class="bi bi-chevron-right tp-tile-arrow"></i>
+          <i class="bi <?= $has_url ? 'bi-box-arrow-up-right' : 'bi-chevron-right' ?> tp-tile-arrow"></i>
         </a>
       </div>
     <?php endforeach; ?>
