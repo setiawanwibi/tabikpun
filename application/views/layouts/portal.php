@@ -138,10 +138,14 @@ $is_pr_open = in_array($active, $program_review_items, TRUE);
           </li>
 
           <li class="tp-nav-item">
-            <a class="tp-nav-link" data-bs-toggle="collapse" href="#menuCompetencyInnovation" role="button" aria-expanded="<?= $is_ci_open ? 'true' : 'false' ?>">
-              <span class="tp-nav-link-inner"><i class="bi bi-lightbulb tp-nav-icon"></i><span>Competency &amp; Innovation</span></span>
-              <i class="bi bi-chevron-right tp-nav-chevron"></i>
-            </a>
+            <div class="d-flex align-items-center">
+              <a href="<?= site_url('competency-innovation') ?>" class="tp-nav-link flex-grow-1 <?= $active === 'competency-innovation' ? 'active' : '' ?>">
+                <span class="tp-nav-link-inner"><i class="bi bi-lightbulb tp-nav-icon"></i><span>Competency &amp; Innovation</span></span>
+              </a>
+              <button type="button" class="btn btn-link p-1 text-decoration-none tp-nav-link" data-bs-toggle="collapse" data-bs-target="#menuCompetencyInnovation" aria-expanded="<?= $is_ci_open ? 'true' : 'false' ?>" aria-label="Toggle submenu Competency & Innovation">
+                <i class="bi bi-chevron-right tp-nav-chevron"></i>
+              </button>
+            </div>
             <ul class="collapse <?= $is_ci_open ? 'show' : '' ?> tp-submenu" id="menuCompetencyInnovation">
               <li><a href="<?= site_url('competency-innovation/sop') ?>" class="tp-nav-link <?= $active === 'ci-sop' ? 'active' : '' ?>">SOP</a></li>
               <li><a href="<?= site_url('competency-innovation/pelatihan') ?>" class="tp-nav-link <?= $active === 'ci-pelatihan' ? 'active' : '' ?>">Pelatihan</a></li>

@@ -1,53 +1,26 @@
 <div class="tp-editorial-header">
   <div class="tp-category-eyebrow">Competency &amp; Innovation</div>
-  <h2 class="tp-editorial-title">SOP (Sistem Mutu ISO 9001 &amp; ISO 37001)</h2>
+  <h2 class="tp-editorial-title">SOP Makro</h2>
   <p class="tp-editorial-lead">
-    Dokumen Standard Operating Procedure (SOP), sertifikat QMS, dan integritas BBPOM.
+    SOP Makro merupakan prosedur level 2 yang diterbitkan oleh BPOM dalam rangka pelaksanaan sistem manajemen POM terintegrasi.
   </p>
 </div>
 
-<!-- Input Utama -->
-<div class="tp-panel">
-  <h3 class="tp-panel-title">Tautan Utama</h3>
-  <div class="d-flex flex-wrap gap-2">
-    <?php
-    $actions = array(
-        // Tambahkan tombol utama di sini, contoh:
-        // array('label' => 'Buka Spreadsheet', 'url' => 'https://...'),
-        array('label' => 'Buka Spreadsheet', 'url' => NULL),
-    );
-    foreach ($actions as $act):
-      $has_url = !empty($act['url']);
-    ?>
-      <a
-        href="<?= $has_url ? html_escape($act['url']) : '#' ?>"
-        <?= $has_url ? 'target="_blank" rel="noopener noreferrer"' : 'title="Menunggu URL Google Sites"' ?>
-        class="btn btn-tp-primary py-2"
-      >
-        <i class="bi bi-file-earmark-spreadsheet me-1"></i><?= html_escape($act['label']) ?>
-      </a>
-    <?php endforeach; ?>
-  </div>
-</div>
 <!-- Grid Kotak-Kotak Dokumen & Referensi -->
 <div class="tp-panel">
-  <h3 class="tp-panel-title">Dokumen &amp; Referensi</h3>
+  <h3 class="tp-panel-title">Daftar SOP Makro</h3>
   <div class="row g-2">
     <?php
     $tiles = array(
-        array('label' => 'ISO 9001: Dokumen Inspeksi (SALDOMU)', 'url' => NULL, 'icon' => 'bi-journal-check'),
-        array('label' => 'ISO 9001: Sertifikat QMS', 'url' => NULL, 'icon' => 'bi-award'),
-        array('label' => 'ISO 9001: SOP Makro Inspeksi Sarana Produksi &amp; Distribusi', 'url' => NULL, 'icon' => 'bi-file-earmark-text'),
-        array('label' => 'ISO 37001: INTEGRITAS BBPOM', 'url' => NULL, 'icon' => 'bi-shield-check'),
-        array('label' => '1. POM-02.01/CFM.01/SOP.02 — Pembekuan, Pembatalan atau Pencabutan Izin/Perizinan Berusaha', 'url' => NULL, 'icon' => 'bi-file-earmark-pdf'),
-        array('label' => '2. POM-03.01/CFM.01/SOP.01 — Pengawasan Sarana/Fasilitas Produksi, Distribusi &amp; Pelayanan Kefarmasian', 'url' => NULL, 'icon' => 'bi-file-earmark-pdf'),
-        array('label' => '3. POM-03.02/CFM.01/SOP.01 — Sampling dan Pengujian Sediaan Farmasi dan Pangan Olahan serta TL', 'url' => NULL, 'icon' => 'bi-file-earmark-pdf'),
-        array('label' => '4. POM-03.02/CFM.02/SOP.01 — Surveilan Keamanan Obat, OBA, SK, Kosmetik, Obat Kuasi serta TL', 'url' => NULL, 'icon' => 'bi-file-earmark-pdf'),
-        array('label' => '5. POM-03.02/CFM.02/SOP.02 — Penanganan Obat Palsu dan/atau Diduga Palsu', 'url' => NULL, 'icon' => 'bi-file-earmark-pdf'),
-        array('label' => '6. POM-03.02/CFM.03/SOP.02 — Penanganan Kejadian Luar Biasa Keracunan Pangan', 'url' => NULL, 'icon' => 'bi-file-earmark-pdf'),
-        array('label' => '7. POM-03.03/CFM.01/SOP.01 — Pengawasan Iklan Obat, OBA, Obat Kuasi &amp; SK Sebelum Dipublikasikan', 'url' => NULL, 'icon' => 'bi-file-earmark-pdf'),
-        array('label' => '8. POM-03.03/CFM.01/SOP.02 — Pengawasan Promosi/Iklan dan Penandaan/Label Sesudah Dipublikasikan', 'url' => NULL, 'icon' => 'bi-file-earmark-pdf'),
-        array('label' => '9. POM-03.04/CFM.01/SOP.01 — Pengawasan Penandaan/Label Produk Tembakau dan Rokok Elektronik', 'url' => NULL, 'icon' => 'bi-file-earmark-pdf'),
+        array('label' => '1. POM-02.01/CFM.01/SOP.02. Pembekuan, Pembatalan atau Pencabutan terhadap Izin atau Perizinan Berusaha Untuk Menunjang Kegiatan Usaha Subsektor Obat dan Makanan', 'url' => 'https://siasn.pom.go.id/login', 'icon' => 'bi-file-earmark-pdf'),
+        array('label' => '2. POM-03.01/CFM.01/SOP.01. Pengawasan Sarana/Fasilitas Produksi, Distribusi Sediaan Farmasi dan Pangan Olahan dan Pelayanan Kefarmasian serta Fasilitas Khusus Lainnya', 'url' => 'https://siasn.pom.go.id/login', 'icon' => 'bi-file-earmark-pdf'),
+        array('label' => '3. POM-03.02/CFM.01/SOP.01. Sampling dan Pengujian Sediaan Farmasi dan Pangan Olahan serta Tindak Lanjutnya', 'url' => 'https://siasn.pom.go.id/login', 'icon' => 'bi-file-earmark-pdf'),
+        array('label' => '4. POM-03.02/CFM.02/SOP.01. Surveilan Keamanan Obat, Obat Bahan Alam, Suplemen Kesehatan, Kosmetik, dan Obat Kuasi serta Tindak Lanjutnya', 'url' => 'https://siasn.pom.go.id/login', 'icon' => 'bi-file-earmark-pdf'),
+        array('label' => '5. POM-03.02/CFM.02/SOP.02. Penanganan Obat Palsu dan/atau Diduga Palsu', 'url' => 'https://siasn.pom.go.id/login', 'icon' => 'bi-file-earmark-pdf'),
+        array('label' => '6. POM-03.02/CFM.03/SOP.02. Penanganan Kejadian Luar Biasa Keracunan Pangan', 'url' => 'https://siasn.pom.go.id/login', 'icon' => 'bi-file-earmark-pdf'),
+        array('label' => '7. POM-03.03/CFM.01/SOP.01. Pengawasan Iklan Obat, Obat Bahan Alam, Obat Kuasi, dan Suplemen Kesehatan Sebelum Dipublikasikan', 'url' => 'https://siasn.pom.go.id/login', 'icon' => 'bi-file-earmark-pdf'),
+        array('label' => '8. POM-03.03/CFM.01/SOP.02. Pengawasan Promosi/Iklan dan Penandaan/Label Obat dan Makanan Sesudah Dipublikasikan/Diedarkan', 'url' => 'https://siasn.pom.go.id/login', 'icon' => 'bi-file-earmark-pdf'),
+        array('label' => '9. POM-03.04/CFM.01/SOP.01. Pengawasan Penandaan/Label Produk Tembakau dan Rokok Elektronik', 'url' => 'https://siasn.pom.go.id/login', 'icon' => 'bi-file-earmark-pdf'),
     );
     foreach ($tiles as $tile):
       $has_url = !empty($tile['url']);
@@ -64,11 +37,6 @@
         </a>
       </div>
     <?php endforeach; ?>
-    <?php if (empty($tiles)): ?>
-      <div class="col-12">
-        <p class="text-muted small mb-0">Belum ada tautan dokumen/referensi yang ditambahkan.</p>
-      </div>
-    <?php endif; ?>
   </div>
 </div>
 

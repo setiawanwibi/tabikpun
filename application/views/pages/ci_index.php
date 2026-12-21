@@ -1,42 +1,20 @@
 <div class="tp-editorial-header">
   <div class="tp-category-eyebrow">Competency &amp; Innovation</div>
-  <h2 class="tp-editorial-title">Competency &amp; Innovation</h2>
+  <h2 class="tp-editorial-title">Sistem Mutu ISO 9001</h2>
   <p class="tp-editorial-lead">
-    Halaman informasi dan tautan program Competency &amp; Innovation.
+    Halaman informasi dan tautan Sistem Mutu ISO 9001 pada program Competency &amp; Innovation.
   </p>
 </div>
 
-<!-- Input Utama -->
-<div class="tp-panel">
-  <h3 class="tp-panel-title">Tautan Utama</h3>
-  <div class="d-flex flex-wrap gap-2">
-    <?php
-    $actions = array(
-        // Tambahkan tombol utama di sini, contoh:
-        // array('label' => 'Buka Spreadsheet', 'url' => 'https://...'),
-        array('label' => 'Buka Spreadsheet', 'url' => NULL),
-    );
-    foreach ($actions as $act):
-      $has_url = !empty($act['url']);
-    ?>
-      <a
-        href="<?= $has_url ? html_escape($act['url']) : '#' ?>"
-        <?= $has_url ? 'target="_blank" rel="noopener noreferrer"' : 'title="Menunggu URL Google Sites"' ?>
-        class="btn btn-tp-primary py-2"
-      >
-        <i class="bi bi-file-earmark-spreadsheet me-1"></i><?= html_escape($act['label']) ?>
-      </a>
-    <?php endforeach; ?>
-  </div>
-</div>
 <!-- Grid Kotak-Kotak Dokumen & Referensi -->
 <div class="tp-panel">
   <h3 class="tp-panel-title">Dokumen &amp; Referensi</h3>
   <div class="row g-2">
     <?php
     $tiles = array(
-        // Tambahkan item dokumen/referensi di sini, contoh:
-        // array('label' => 'Pedoman', 'url' => 'https://...', 'icon' => 'bi-journal-check'),
+        array('label' => 'Dokumen Inspeksi dapat diakses melalui SALDOMU', 'url' => 'https://bpomlampung.net/aplikasi-ku/aplikasi/saldomu', 'icon' => 'bi-journal-check'),
+        array('label' => 'Sertifikat QMS', 'url' => 'https://qms.pom.go.id/sertifikat-iso-balai-besar-dan-balai-pom-2018/06-balai-besar-pom-di-bandar-lampung', 'icon' => 'bi-award'),
+        array('label' => 'SOP Makro Inspeksi Sarana Produksi dan Distribusi', 'url' => 'https://drive.google.com/file/d/175Vfg-QeidkTvSWtblcIf3RsyZMPSOsB/view', 'icon' => 'bi-file-earmark-text'),
     );
     foreach ($tiles as $tile):
       $has_url = !empty($tile['url']);
@@ -53,11 +31,6 @@
         </a>
       </div>
     <?php endforeach; ?>
-    <?php if (empty($tiles)): ?>
-      <div class="col-12">
-        <p class="text-muted small mb-0">Belum ada tautan dokumen/referensi yang ditambahkan.</p>
-      </div>
-    <?php endif; ?>
   </div>
 </div>
 

@@ -12,8 +12,6 @@
   <div class="d-flex flex-wrap gap-2">
     <?php
     $actions = array(
-        // Tambahkan tombol utama di sini, contoh:
-        // array('label' => 'Buka Spreadsheet', 'url' => 'https://...'),
         array('label' => 'Apakah CAPA Sudah Dijawab?', 'url' => 'https://docs.google.com/spreadsheets/d/1qOISMCRPIrYa2ebm-buUu1xLsZ2cLZ2vJX-nBViE8nQ/edit?gid=257135399#gid=257135399'),
     );
     foreach ($actions as $act):
