@@ -11,6 +11,20 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="<?= base_url('assets/css/tabikpun.css') ?>" rel="stylesheet">
   <style>
+    body.tp-login-page {
+      position: relative;
+    }
+
+    body.tp-login-page::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: url('<?= base_url('assets/images/bg-login.jpg') ?>') center center / cover no-repeat;
+      opacity: 0.25;
+      z-index: 0;
+      pointer-events: none;
+    }
+
     .tp-login-ref-card {
       width: 100%;
       max-width: 390px;
@@ -19,6 +33,7 @@
       border-radius: 10px;
       padding: 64px 32px 32px;
       position: relative;
+      z-index: 1;
       margin-top: 44px;
       box-shadow: var(--tp-shadow-md);
     }

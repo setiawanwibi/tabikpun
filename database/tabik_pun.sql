@@ -38,6 +38,7 @@ CREATE TABLE IF NOT EXISTS `login_attempts` (
   KEY `idx_login_attempts_attempted_at` (`attempted_at`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+
 -- 8.3 activity_logs
 CREATE TABLE IF NOT EXISTS `activity_logs` (
   `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
