@@ -1,8 +1,8 @@
 <div class="tp-editorial-header">
   <div class="tp-category-eyebrow">Program Review</div>
-  <h2 class="tp-editorial-title">Management Review</h2>
+  <h2 class="tp-editorial-title">Tinjauan Manajemen (RTM)</h2>
   <p class="tp-editorial-lead">
-    Informasi dan tautan Google Spreadsheet Management Review.
+    Membahas secara keseluruhan manajemen terhadap semua unsur sebagai sarana kontemplasi, kata cak lontong "Mikiiir..."
   </p>
 </div>
 
@@ -12,9 +12,7 @@
   <div class="d-flex flex-wrap gap-2">
     <?php
     $actions = array(
-        // Tambahkan tombol utama di sini, contoh:
-        // array('label' => 'Buka Spreadsheet', 'url' => 'https://...'),
-        array('label' => 'Buka Spreadsheet', 'url' => NULL),
+        array('label' => 'Manajemen Review', 'url' => 'https://drive.google.com/drive/folders/1wZT10Eh_OrSroKTxnxTTmywWeTZSYv9c'),
     );
     foreach ($actions as $act):
       $has_url = !empty($act['url']);

@@ -39,6 +39,7 @@ $route['competency-innovation/pelatihan'] = 'CompetencyInnovation/pelatihan';
 $route['competency-innovation/new-innovation'] = 'CompetencyInnovation/new_innovation';
 
 // Bisnis Proses
+$route['bisnis-proses'] = 'BisnisProses/index';
 $route['bisnis-proses/sarana-distribusi'] = 'BisnisProses/sarana_distribusi';
 $route['bisnis-proses/distribusi-obat'] = 'BisnisProses/distribusi_obat';
 $route['bisnis-proses/distribusi-pangan'] = 'BisnisProses/distribusi_pangan';
@@ -62,6 +63,7 @@ $route['bisnis-proses/iku-tl'] = 'BisnisProses/iku_tl';
 $route['bisnis-proses/monev-email'] = 'BisnisProses/monev_email';
 
 // Program Review
+$route['program-review'] = 'ProgramReview/index';
 $route['program-review/money-bulanan'] = 'ProgramReview/money_bulanan';
 $route['program-review/system-audit'] = 'ProgramReview/system_audit';
 $route['program-review/document-review'] = 'ProgramReview/document_review';
@@ -110,6 +112,7 @@ $route['competency-innovation/pelatihan'] = 'CompetencyInnovation/pelatihan';
 $route['competency-innovation/new-innovation'] = 'CompetencyInnovation/new_innovation';
 
 // Bisnis Proses
+$route['bisnis-proses'] = 'BisnisProses/index';
 $route['bisnis-proses/sarana-distribusi'] = 'BisnisProses/sarana_distribusi';
 $route['bisnis-proses/distribusi-obat'] = 'BisnisProses/distribusi_obat';
 $route['bisnis-proses/distribusi-pangan'] = 'BisnisProses/distribusi_pangan';
@@ -133,6 +136,7 @@ $route['bisnis-proses/iku-tl'] = 'BisnisProses/iku_tl';
 $route['bisnis-proses/monev-email'] = 'BisnisProses/monev_email';
 
 // Program Review
+$route['program-review'] = 'ProgramReview/index';
 $route['program-review/money-bulanan'] = 'ProgramReview/money_bulanan';
 $route['program-review/system-audit'] = 'ProgramReview/system_audit';
 $route['program-review/document-review'] = 'ProgramReview/document_review';

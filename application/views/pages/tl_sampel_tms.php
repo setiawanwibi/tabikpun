@@ -1,6 +1,6 @@
 <div class="tp-editorial-header">
   <div class="tp-category-eyebrow">Bisnis Proses / Sampling, Uji &amp; Monev TMS</div>
-  <h2 class="tp-editorial-title">TL Sampel TMS</h2>
+  <h2 class="tp-editorial-title">Monev Permintaan TL dari Eksternal</h2>
   <p class="tp-editorial-lead">
     Catatan bukti inspeksi dan penyimpanan tautan Tindak Lanjut Sampel Tidak Memenuhi Syarat (TMS).
   </p>
@@ -12,7 +12,7 @@
   <div class="d-flex flex-wrap gap-2">
     <?php
     $actions = array(
-        array('label' => 'Buka Spreadsheet', 'url' => 'https://docs.google.com/spreadsheets/d/1FxEV5WMcyUrW6DqIWm-J1ZRY6Kyq3gv2xEts_00aNq4/edit?pli=1&gid=0#gid=0'),
+        array('label' => 'Monev Tindak Lanjut Sampel TMS', 'url' => 'https://docs.google.com/spreadsheets/d/1FxEV5WMcyUrW6DqIWm-J1ZRY6Kyq3gv2xEts_00aNq4/edit?pli=1&gid=0#gid=0'),
     );
     foreach ($actions as $act):
       $has_url = !empty($act['url']);

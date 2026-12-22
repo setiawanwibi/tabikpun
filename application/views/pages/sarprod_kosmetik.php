@@ -10,7 +10,7 @@
 <div class="tp-panel">
   <h3 class="tp-panel-title">Input Data Sarprod Kosmetik</h3>
   <div style="max-width: 460px;">
-    <a href="https://docs.google.com/spreadsheets/d/1eLxhRxH933t_5ZKI66Y8NxWzsRAfPlVCq3Ps44I2ees/edit?gid=1155531205#gid=1155531205" class="btn btn-tp-primary w-100 py-2" title="Menunggu URL Google Sites">
+    <a href="https://docs.google.com/spreadsheets/d/1eLxhRxH933t_5ZKI66Y8NxWzsRAfPlVCq3Ps44I2ees/edit?gid=1155531205#gid=1155531205" target="_blank" rel="noopener noreferrer" class="btn btn-tp-primary w-100 py-2" title="Input Sarana Produksi Kosmetik 2025 &amp; 2026">
       <i class="bi bi-file-earmark-spreadsheet me-1"></i>INPUT SARANA PRODUKSI KOSMETIK 2025 &amp; 2026
     </a>
   </div>

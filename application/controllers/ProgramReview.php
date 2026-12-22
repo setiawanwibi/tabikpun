@@ -3,6 +3,15 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 
 class ProgramReview extends Auth_Controller
 {
+    public function index()
+    {
+        $this->render_portal('pages/pr_index', array(
+            'page_title'  => 'Program Review',
+            'active_menu' => 'program-review',
+            'breadcrumb'  => array('Program Review'),
+        ));
+    }
+
     public function money_bulanan()
     {
         $this->render_portal('pages/pr_money_bulanan', array(

@@ -10,7 +10,7 @@
 <div class="tp-panel">
   <h3 class="tp-panel-title">Input Data Pengawasan Iklan</h3>
   <div style="max-width: 360px;">
-    <a href="https://drive.google.com/drive/folders/1pfk7TLnQu_MTg9RQ3yuL1DFYegDEEkvw" class="btn btn-tp-primary w-100 py-2" title="Menunggu URL Google Sites">
+    <a href="https://drive.google.com/drive/folders/1pfk7TLnQu_MTg9RQ3yuL1DFYegDEEkvw" target="_blank" rel="noopener noreferrer" class="btn btn-tp-primary w-100 py-2" title="Input Iklan">
       <i class="bi bi-file-earmark-spreadsheet me-1"></i>Input Iklan
     </a>
   </div>

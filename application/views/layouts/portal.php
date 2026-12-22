@@ -1,13 +1,13 @@
 <?php
 $active = isset($active_menu) ? $active_menu : '';
 $bisnis_proses_items = array(
-    'sarana-distribusi', 'distribusi-obat', 'distribusi-pangan', 'distribusi-kosmetik', 'distribusi-oba-sk',
+    'bisnis-proses', 'sarana-distribusi', 'distribusi-obat', 'distribusi-pangan', 'distribusi-kosmetik', 'distribusi-oba-sk',
     'sarprod-md', 'sarprod-oba', 'sarprod-kosmetik',
     'sampling-uji-monev-tms', 'tl-sampel-tms', 'temuan-produk', 'iklan',
     'sppg', 'pendampingan-haccp-sppg', 'klb', 'tembakau', 'cesium-137', 'tl-pengaduan', 'dak', 'iku-tl', 'monev-email'
 );
 $ci_items = array('competency-innovation', 'ci-sop', 'ci-pelatihan', 'ci-new-innovation');
-$program_review_items = array('money-bulanan', 'system-audit', 'document-review', 'management-review');
+$program_review_items = array('program-review', 'money-bulanan', 'system-audit', 'document-review', 'management-review');
 $is_bp_open = in_array($active, $bisnis_proses_items, TRUE);
 $is_ci_open = in_array($active, $ci_items, TRUE);
 $is_pr_open = in_array($active, $program_review_items, TRUE);
@@ -56,16 +56,24 @@ $is_pr_open = in_array($active, $program_review_items, TRUE);
 
           <!-- Bisnis Proses -->
           <li class="tp-nav-item">
-            <a class="tp-nav-link" data-bs-toggle="collapse" href="#menuBisnisProses" role="button" aria-expanded="<?= $is_bp_open ? 'true' : 'false' ?>">
-              <span class="tp-nav-link-inner"><i class="bi bi-diagram-3 tp-nav-icon"></i><span>Bisnis Proses</span></span>
-              <i class="bi bi-chevron-right tp-nav-chevron"></i>
-            </a>
+            <div class="d-flex align-items-center">
+              <a href="<?= site_url('bisnis-proses') ?>" class="tp-nav-link flex-grow-1 <?= $active === 'bisnis-proses' ? 'active' : '' ?>">
+                <span class="tp-nav-link-inner"><i class="bi bi-diagram-3 tp-nav-icon"></i><span>Bisnis Proses</span></span>
+              </a>
+              <button type="button" class="btn btn-link p-1 text-decoration-none tp-nav-link" data-bs-toggle="collapse" data-bs-target="#menuBisnisProses" aria-expanded="<?= $is_bp_open ? 'true' : 'false' ?>" aria-label="Toggle submenu Bisnis Proses">
+                <i class="bi bi-chevron-right tp-nav-chevron"></i>
+              </button>
+            </div>
             <ul class="collapse <?= $is_bp_open ? 'show' : '' ?> tp-submenu" id="menuBisnisProses">
               <li class="tp-nav-item">
-                <a class="tp-nav-link" data-bs-toggle="collapse" href="#menuSaranaDistribusi" role="button" aria-expanded="<?= in_array($active, array('sarana-distribusi','distribusi-obat','distribusi-pangan','distribusi-kosmetik','distribusi-oba-sk'), TRUE) ? 'true' : 'false' ?>">
-                  <span>Sarana Distribusi</span>
-                  <i class="bi bi-chevron-right tp-nav-chevron"></i>
-                </a>
+                <div class="d-flex align-items-center">
+                  <a href="<?= site_url('bisnis-proses/sarana-distribusi') ?>" class="tp-nav-link flex-grow-1 <?= $active === 'sarana-distribusi' ? 'active' : '' ?>">
+                    <span>Sarana Distribusi</span>
+                  </a>
+                  <button type="button" class="btn btn-link p-1 text-decoration-none tp-nav-link" data-bs-toggle="collapse" data-bs-target="#menuSaranaDistribusi" aria-expanded="<?= in_array($active, array('sarana-distribusi','distribusi-obat','distribusi-pangan','distribusi-kosmetik','distribusi-oba-sk'), TRUE) ? 'true' : 'false' ?>" aria-label="Toggle submenu Sarana Distribusi">
+                    <i class="bi bi-chevron-right tp-nav-chevron"></i>
+                  </button>
+                </div>
                 <ul class="collapse <?= in_array($active, array('sarana-distribusi','distribusi-obat','distribusi-pangan','distribusi-kosmetik','distribusi-oba-sk'), TRUE) ? 'show' : '' ?> tp-submenu-l3" id="menuSaranaDistribusi">
                   <li><a href="<?= site_url('bisnis-proses/distribusi-obat') ?>" class="tp-nav-link <?= $active === 'distribusi-obat' ? 'active' : '' ?>">Distribusi Obat</a></li>
                   <li><a href="<?= site_url('bisnis-proses/distribusi-pangan') ?>" class="tp-nav-link <?= $active === 'distribusi-pangan' ? 'active' : '' ?>">Distribusi Pangan</a></li>
@@ -83,10 +91,14 @@ $is_pr_open = in_array($active, $program_review_items, TRUE);
                 <a href="<?= site_url('bisnis-proses/sarprod-kosmetik') ?>" class="tp-nav-link <?= $active === 'sarprod-kosmetik' ? 'active' : '' ?>"><span>Sarprod Kosmetik</span></a>
               </li>
               <li class="tp-nav-item">
-                <a class="tp-nav-link" data-bs-toggle="collapse" href="#menuSampling" role="button" aria-expanded="<?= in_array($active, array('sampling-uji-monev-tms','tl-sampel-tms','temuan-produk'), TRUE) ? 'true' : 'false' ?>">
-                  <span>Sampling, Uji &amp; Monev TMS</span>
-                  <i class="bi bi-chevron-right tp-nav-chevron"></i>
-                </a>
+                <div class="d-flex align-items-center">
+                  <a href="<?= site_url('bisnis-proses/sampling-uji-monev-tms') ?>" class="tp-nav-link flex-grow-1 <?= $active === 'sampling-uji-monev-tms' ? 'active' : '' ?>">
+                    <span>Sampling, Uji &amp; Monev TMS</span>
+                  </a>
+                  <button type="button" class="btn btn-link p-1 text-decoration-none tp-nav-link" data-bs-toggle="collapse" data-bs-target="#menuSampling" aria-expanded="<?= in_array($active, array('sampling-uji-monev-tms','tl-sampel-tms','temuan-produk'), TRUE) ? 'true' : 'false' ?>" aria-label="Toggle submenu Sampling, Uji & Monev TMS">
+                    <i class="bi bi-chevron-right tp-nav-chevron"></i>
+                  </button>
+                </div>
                 <ul class="collapse <?= in_array($active, array('sampling-uji-monev-tms','tl-sampel-tms','temuan-produk'), TRUE) ? 'show' : '' ?> tp-submenu-l3" id="menuSampling">
                   <li><a href="<?= site_url('bisnis-proses/tl-sampel-tms') ?>" class="tp-nav-link <?= $active === 'tl-sampel-tms' ? 'active' : '' ?>">TL Sampel TMS</a></li>
                   <li><a href="<?= site_url('bisnis-proses/temuan-produk') ?>" class="tp-nav-link <?= $active === 'temuan-produk' ? 'active' : '' ?>">Temuan Produk</a></li>
@@ -155,10 +167,14 @@ $is_pr_open = in_array($active, $program_review_items, TRUE);
 
           <!-- Program Review -->
           <li class="tp-nav-item">
-            <a class="tp-nav-link" data-bs-toggle="collapse" href="#menuProgramReview" role="button" aria-expanded="<?= $is_pr_open ? 'true' : 'false' ?>">
-              <span class="tp-nav-link-inner"><i class="bi bi-clipboard-check tp-nav-icon"></i><span>Program Review</span></span>
-              <i class="bi bi-chevron-right tp-nav-chevron"></i>
-            </a>
+            <div class="d-flex align-items-center">
+              <a href="<?= site_url('program-review') ?>" class="tp-nav-link flex-grow-1 <?= $active === 'program-review' ? 'active' : '' ?>">
+                <span class="tp-nav-link-inner"><i class="bi bi-clipboard-check tp-nav-icon"></i><span>Program Review</span></span>
+              </a>
+              <button type="button" class="btn btn-link p-1 text-decoration-none tp-nav-link" data-bs-toggle="collapse" data-bs-target="#menuProgramReview" aria-expanded="<?= $is_pr_open ? 'true' : 'false' ?>" aria-label="Toggle submenu Program Review">
+                <i class="bi bi-chevron-right tp-nav-chevron"></i>
+              </button>
+            </div>
             <ul class="collapse <?= $is_pr_open ? 'show' : '' ?> tp-submenu" id="menuProgramReview">
               <li><a href="<?= site_url('program-review/money-bulanan') ?>" class="tp-nav-link <?= $active === 'money-bulanan' ? 'active' : '' ?>">Monev Bulanan</a></li>
               <li><a href="<?= site_url('program-review/system-audit') ?>" class="tp-nav-link <?= $active === 'system-audit' ? 'active' : '' ?>">System Audit</a></li>
@@ -225,14 +241,184 @@ $is_pr_open = in_array($active, $program_review_items, TRUE);
         </div>
       </header>
 
-      <div class="w-100 overflow-hidden border-bottom" style="height: 170px; border-color: var(--tp-border) !important;">
-        <img
-          src="<?= base_url('assets/images/header-gedung.jpg') ?>"
-          alt="Laboratorium Balai Besar POM di Bandar Lampung - Gedung Beguwai"
-          class="w-100 h-100"
-          style="object-fit: cover; object-position: center 35%; display: block;"
-        >
+      <div class="tp-header-gallery border-bottom" id="tpHeaderGallery">
+        <div class="tp-header-gallery-viewport">
+          <div class="tp-header-gallery-track" id="tpHeaderGalleryTrack">
+            <?php
+            $hg_images = array();
+            for ($i = 1; $i <= 8; $i++) {
+              $hg_images[] = base_url('assets/images/gallery/gallery-' . $i . '.jpg');
+            }
+            // Tambah 3 clone di akhir untuk transisi loop yang mulus
+            $hg_render = array_merge($hg_images, array_slice($hg_images, 0, 3));
+            foreach ($hg_render as $idx => $img_src):
+              $num = ($idx % 8) + 1;
+            ?>
+              <div class="tp-header-gallery-item">
+                <img src="<?= $img_src ?>" alt="Dokumentasi TABIK PUN <?= $num ?>">
+              </div>
+            <?php endforeach; ?>
+          </div>
+
+          <button type="button" class="tp-hg-nav tp-hg-prev" id="tpHgPrev" aria-label="Foto Sebelumnya">
+            <i class="bi bi-chevron-left"></i>
+          </button>
+          <button type="button" class="tp-hg-nav tp-hg-next" id="tpHgNext" aria-label="Foto Berikutnya">
+            <i class="bi bi-chevron-right"></i>
+          </button>
+        </div>
       </div>
+
+      <style>
+        .tp-header-gallery {
+          background: var(--tp-surface);
+          border-color: var(--tp-border) !important;
+          padding: 10px 16px;
+        }
+
+        .tp-header-gallery-viewport {
+          position: relative;
+          overflow: hidden;
+          border-radius: var(--tp-radius);
+        }
+
+        .tp-header-gallery-track {
+          display: flex;
+          gap: 10px;
+          transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+          will-change: transform;
+        }
+
+        .tp-header-gallery-item {
+          flex: 0 0 calc((100% - 20px) / 3);
+          height: 175px;
+          border-radius: var(--tp-radius);
+          overflow: hidden;
+          border: 1px solid var(--tp-border);
+          background: var(--tp-bg);
+        }
+
+        .tp-header-gallery-item img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          object-position: center;
+          display: block;
+        }
+
+        @media (max-width: 767.98px) {
+          .tp-header-gallery-item {
+            flex: 0 0 calc((100% - 10px) / 2);
+            height: 150px;
+          }
+        }
+
+        @media (max-width: 575.98px) {
+          .tp-header-gallery-item {
+            flex: 0 0 100%;
+            height: 165px;
+          }
+        }
+
+        .tp-hg-nav {
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          width: 32px;
+          height: 32px;
+          border-radius: 50%;
+          border: 1px solid rgba(255, 255, 255, 0.3);
+          background: rgba(15, 23, 42, 0.55);
+          color: #fff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+          z-index: 4;
+          opacity: 0;
+          transition: opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .tp-header-gallery-viewport:hover .tp-hg-nav {
+          opacity: 1;
+        }
+
+        .tp-hg-nav:hover {
+          background: var(--tp-magenta);
+          border-color: var(--tp-magenta);
+        }
+
+        .tp-hg-prev { left: 10px; }
+        .tp-hg-next { right: 10px; }
+      </style>
+
+      <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          var wrap = document.getElementById('tpHeaderGallery');
+          var track = document.getElementById('tpHeaderGalleryTrack');
+          var prevBtn = document.getElementById('tpHgPrev');
+          var nextBtn = document.getElementById('tpHgNext');
+          if (!wrap || !track) return;
+
+          var totalOriginal = 8;
+          var index = 0;
+          var gap = 10;
+          var isTransitioning = false;
+
+          function getStepWidth() {
+            var firstItem = track.querySelector('.tp-header-gallery-item');
+            return firstItem ? (firstItem.getBoundingClientRect().width + gap) : 0;
+          }
+
+          function moveTo(targetIndex, animate) {
+            var step = getStepWidth();
+            if (!step) return;
+            track.style.transition = animate ? 'transform 0.6s cubic-bezier(0.22, 1, 0.36, 1)' : 'none';
+            track.style.transform = 'translateX(-' + (targetIndex * step) + 'px)';
+          }
+
+          function nextSlide() {
+            if (isTransitioning) return;
+            isTransitioning = true;
+            index += 1;
+            moveTo(index, true);
+          }
+
+          function prevSlide() {
+            if (isTransitioning) return;
+            if (index <= 0) {
+              index = totalOriginal;
+              moveTo(index, false);
+              track.offsetHeight; // force reflow
+            }
+            isTransitioning = true;
+            index -= 1;
+            moveTo(index, true);
+          }
+
+          track.addEventListener('transitionend', function () {
+            if (index >= totalOriginal) {
+              index = 0;
+              moveTo(index, false);
+            }
+            isTransitioning = false;
+          });
+
+          if (nextBtn) nextBtn.addEventListener('click', nextSlide);
+          if (prevBtn) prevBtn.addEventListener('click', prevSlide);
+
+          window.addEventListener('resize', function () {
+            moveTo(index, false);
+          });
+
+          var timer = setInterval(nextSlide, 2000);
+          wrap.addEventListener('mouseenter', function () { clearInterval(timer); });
+          wrap.addEventListener('mouseleave', function () {
+            clearInterval(timer);
+            timer = setInterval(nextSlide, 2000);
+          });
+        });
+      </script>
 
       <main class="tp-content">
         <?php $this->load->view($content_view); ?>

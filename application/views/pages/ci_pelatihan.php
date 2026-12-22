@@ -6,38 +6,15 @@
   </p>
 </div>
 
-<!-- Input Utama -->
-<div class="tp-panel">
-  <h3 class="tp-panel-title">Tautan Utama</h3>
-  <div class="d-flex flex-wrap gap-2">
-    <?php
-    $actions = array(
-        // Tambahkan tombol utama di sini, contoh:
-        // array('label' => 'Buka Spreadsheet', 'url' => 'https://...'),
-        array('label' => 'Buka Spreadsheet', 'url' => NULL),
-    );
-    foreach ($actions as $act):
-      $has_url = !empty($act['url']);
-    ?>
-      <a
-        href="<?= $has_url ? html_escape($act['url']) : '#' ?>"
-        <?= $has_url ? 'target="_blank" rel="noopener noreferrer"' : 'title="Menunggu URL Google Sites"' ?>
-        class="btn btn-tp-primary py-2"
-      >
-        <i class="bi bi-file-earmark-spreadsheet me-1"></i><?= html_escape($act['label']) ?>
-      </a>
-    <?php endforeach; ?>
-  </div>
-</div>
 <!-- Grid Kotak-Kotak Dokumen & Referensi -->
 <div class="tp-panel">
   <h3 class="tp-panel-title">Dokumen &amp; Referensi</h3>
   <div class="row g-2">
     <?php
     $tiles = array(
-        array('label' => 'Riwayat dan Rencana Pelatihan', 'url' => NULL, 'icon' => 'bi-calendar-check'),
-        array('label' => 'AKPK', 'url' => NULL, 'icon' => 'bi-clipboard-data'),
-        array('label' => 'Library of Competency', 'url' => NULL, 'icon' => 'bi-collection'),
+        array('label' => 'Riwayat dan Rencana Pelatihan', 'url' => 'https://docs.google.com/spreadsheets/d/1JIFDfOvM__NwrLiE5Rok9C5tWe7Ry_xdVI5gDsoR5M0/edit?gid=2061541549#gid=2061541549', 'icon' => 'bi-calendar-check'),
+        array('label' => 'AKPK', 'url' => 'https://docs.google.com/spreadsheets/d/1DBPTnPWGYow0CGv2wPswlsmdeziPbKIBsTsAGyXCqIU/edit?gid=2077128345#gid=2077128345', 'icon' => 'bi-clipboard-data'),
+        array('label' => 'Library of Competency', 'url' => 'https://docs.google.com/spreadsheets/d/1YqcMfcTBst8L5TLMG-xtthNg0GKyr-s7j6ZT17e8zhA/edit?gid=0#gid=0', 'icon' => 'bi-collection'),
     );
     foreach ($tiles as $tile):
       $has_url = !empty($tile['url']);

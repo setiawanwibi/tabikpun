@@ -10,11 +10,11 @@
 <div class="tp-panel">
   <h3 class="tp-panel-title">Input Data Distribusi Kosmetik</h3>
   <div class="d-flex flex-wrap gap-2">
-    <a href="https://docs.google.com/spreadsheets/d/1EcryuGtzFJ21c_JnSFTVUsXwcZuEcMpM/edit?gid=549911851#gid=549911851" class="btn btn-tp-primary py-2" title="Input Distribusi Kosmetik 2025">
-      <i class="bi bi-file-earmark-spreadsheet me-1"></i>Input Distribusi Kosmetik 2025
+    <a href="https://docs.google.com/spreadsheets/d/1EcryuGtzFJ21c_JnSFTVUsXwcZuEcMpM/edit?gid=549911851#gid=549911851" target="_blank" rel="noopener noreferrer" class="btn btn-tp-primary py-2" title="Input Distribusi Kosmetik 2025">
+      <i class="bi bi-file-earmark-spreadsheet me-1"></i>Distribusi Kosmetik 2025
     </a>
-    <a href="https://docs.google.com/spreadsheets/d/1Stn9v2WpftSkJP8qhqhOLxqKHRaR4C2jOtOR1h0a_c4/edit?gid=1636181210#gid=1636181210" class="btn btn-tp-primary py-2" title="Input Distribusi Kosmetik 2026">
-      <i class="bi bi-file-earmark-spreadsheet me-1"></i>Input Distribusi Kosmetik 2026
+    <a href="https://docs.google.com/spreadsheets/d/1Stn9v2WpftSkJP8qhqhOLxqKHRaR4C2jOtOR1h0a_c4/edit?gid=1636181210#gid=1636181210" target="_blank" rel="noopener noreferrer" class="btn btn-tp-primary py-2" title="Input Distribusi Kosmetik 2026">
+      <i class="bi bi-file-earmark-spreadsheet me-1"></i>Distribusi Kosmetik 2026
     </a>
   </div>
 </div>
