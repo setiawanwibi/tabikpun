@@ -241,6 +241,7 @@ $is_pr_open = in_array($active, $program_review_items, TRUE);
         </div>
       </header>
 
+      <?php if ($active !== 'home'): ?>
       <div class="tp-header-gallery border-bottom" id="tpHeaderGallery">
         <div class="tp-header-gallery-viewport">
           <div class="tp-header-gallery-track" id="tpHeaderGalleryTrack">
@@ -249,8 +250,8 @@ $is_pr_open = in_array($active, $program_review_items, TRUE);
             for ($i = 1; $i <= 8; $i++) {
               $hg_images[] = base_url('assets/images/gallery/gallery-' . $i . '.jpg');
             }
-            // Tambah 3 clone di akhir untuk transisi loop yang mulus
-            $hg_render = array_merge($hg_images, array_slice($hg_images, 0, 3));
+            // Tambah 4 clone di akhir untuk transisi loop yang mulus
+            $hg_render = array_merge($hg_images, array_slice($hg_images, 0, 4));
             foreach ($hg_render as $idx => $img_src):
               $num = ($idx % 8) + 1;
             ?>
@@ -273,7 +274,7 @@ $is_pr_open = in_array($active, $program_review_items, TRUE);
         .tp-header-gallery {
           background: var(--tp-surface);
           border-color: var(--tp-border) !important;
-          padding: 10px 16px;
+          padding: 8px 16px;
         }
 
         .tp-header-gallery-viewport {
@@ -290,8 +291,8 @@ $is_pr_open = in_array($active, $program_review_items, TRUE);
         }
 
         .tp-header-gallery-item {
-          flex: 0 0 calc((100% - 20px) / 3);
-          height: 175px;
+          flex: 0 0 calc((100% - 30px) / 4);
+          height: 115px;
           border-radius: var(--tp-radius);
           overflow: hidden;
           border: 1px solid var(--tp-border);
@@ -302,21 +303,21 @@ $is_pr_open = in_array($active, $program_review_items, TRUE);
           width: 100%;
           height: 100%;
           object-fit: cover;
-          object-position: center;
+          object-position: center 20%;
           display: block;
         }
 
         @media (max-width: 767.98px) {
           .tp-header-gallery-item {
             flex: 0 0 calc((100% - 10px) / 2);
-            height: 150px;
+            height: 105px;
           }
         }
 
         @media (max-width: 575.98px) {
           .tp-header-gallery-item {
             flex: 0 0 100%;
-            height: 165px;
+            height: 115px;
           }
         }
 
@@ -419,6 +420,7 @@ $is_pr_open = in_array($active, $program_review_items, TRUE);
           });
         });
       </script>
+      <?php endif; ?>
 
       <main class="tp-content">
         <?php $this->load->view($content_view); ?>
