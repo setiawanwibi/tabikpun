@@ -1,9 +1,17 @@
-<div class="tp-editorial-header">
-  <div class="tp-category-eyebrow">Portal Internal BPOM</div>
-  <h2 class="tp-editorial-title">TABIK PUN &mdash; Catatan Bukti Inspeksi &amp; Penyimpanan Unik</h2>
-  <p class="tp-editorial-lead">
-    Pusat penyimpanan dan akses tautan Google Spreadsheet berisi data inspeksi, pengawasan, pemeriksaan, serta dokumentasi kegiatan berdasarkan kategori dan program kerja.
-  </p>
+<div class="tp-hero-banner text-center mb-4">
+  <div class="tp-hero-content">
+    <h1 class="tp-hero-title">Tabik Pun</h1>
+    <p class="tp-hero-acronym">
+      ca<span class="tp-acr tp-acr-t">T</span><span class="tp-acr tp-acr-a">A</span>tan
+      <span class="tp-acr tp-acr-b">B</span>ukti
+      <span class="tp-acr tp-acr-i">I</span>nspe<span class="tp-acr tp-acr-k">K</span>si &amp;
+      <span class="tp-acr tp-acr-p">P</span>enyimpanan
+      <span class="tp-acr tp-acr-u">U</span><span class="tp-acr tp-acr-n">N</span>ik
+    </p>
+    <p class="tp-hero-lead mx-auto mb-0">
+      Pusat penyimpanan dan akses tautan Google Spreadsheet berisi data inspeksi, pengawasan, pemeriksaan, serta dokumentasi kegiatan berdasarkan kategori dan program kerja.
+    </p>
+  </div>
 </div>
 
 <!-- Coverflow / Peek Gallery -->
@@ -54,6 +62,69 @@
 </div>
 
 <style>
+  .tp-hero-banner {
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    padding: 40px 24px;
+    background: linear-gradient(135deg, #1e293b 0%, #312e81 55%, #831843 100%);
+    color: #ffffff;
+    box-shadow: var(--tp-shadow-md);
+  }
+
+  .tp-hero-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url('<?= base_url('assets/images/bg-login.jpg') ?>') center center / cover no-repeat;
+    opacity: 0.22;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .tp-hero-content {
+    position: relative;
+    z-index: 1;
+  }
+
+  .tp-hero-title {
+    font-size: clamp(1.9rem, 3.5vw, 2.75rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+    color: #ffffff;
+  }
+
+  .tp-hero-acronym {
+    font-size: clamp(1.05rem, 2vw, 1.35rem);
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 12px;
+    letter-spacing: 0.01em;
+  }
+
+  .tp-acr {
+    font-weight: 800;
+    padding: 0 1px;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+  }
+
+  .tp-acr-t { color: #fb7185; }
+  .tp-acr-a { color: #fbbf24; }
+  .tp-acr-b { color: #facc15; }
+  .tp-acr-i { color: #60a5fa; }
+  .tp-acr-k { color: #e879f9; }
+  .tp-acr-p { color: #22d3ee; }
+  .tp-acr-u { color: #f87171; }
+  .tp-acr-n { color: #818cf8; }
+
+  .tp-hero-lead {
+    max-width: 680px;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.78);
+  }
+
   .tp-gallery-shell {
     background: var(--tp-surface);
     border: 1px solid var(--tp-border);

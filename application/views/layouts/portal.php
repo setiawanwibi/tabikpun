@@ -305,6 +305,12 @@ $is_pr_open = in_array($active, $program_review_items, TRUE);
           object-fit: cover;
           object-position: center 20%;
           display: block;
+          opacity: 0.45;
+          transition: opacity 0.25s ease;
+        }
+
+        .tp-header-gallery-item:hover img {
+          opacity: 0.85;
         }
 
         @media (max-width: 767.98px) {
