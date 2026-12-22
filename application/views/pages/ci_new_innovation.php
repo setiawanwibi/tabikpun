@@ -6,40 +6,17 @@
   </p>
 </div>
 
-<!-- Input Utama -->
-<div class="tp-panel">
-  <h3 class="tp-panel-title">Tautan Utama</h3>
-  <div class="d-flex flex-wrap gap-2">
-    <?php
-    $actions = array(
-        // Tambahkan tombol utama di sini, contoh:
-        // array('label' => 'Buka Spreadsheet', 'url' => 'https://...'),
-        array('label' => 'Buka Spreadsheet', 'url' => NULL),
-    );
-    foreach ($actions as $act):
-      $has_url = !empty($act['url']);
-    ?>
-      <a
-        href="<?= $has_url ? html_escape($act['url']) : '#' ?>"
-        <?= $has_url ? 'target="_blank" rel="noopener noreferrer"' : 'title="Menunggu URL Google Sites"' ?>
-        class="btn btn-tp-primary py-2"
-      >
-        <i class="bi bi-file-earmark-spreadsheet me-1"></i><?= html_escape($act['label']) ?>
-      </a>
-    <?php endforeach; ?>
-  </div>
-</div>
 <!-- Grid Kotak-Kotak Dokumen & Referensi -->
 <div class="tp-panel">
   <h3 class="tp-panel-title">Dokumen &amp; Referensi</h3>
   <div class="row g-2">
     <?php
     $tiles = array(
-        array('label' => 'Sikam', 'url' => NULL, 'icon' => 'bi-globe'),
-        array('label' => 'Tabik pun', 'url' => NULL, 'icon' => 'bi-window-desktop'),
-        array('label' => 'Klinik CAPA', 'url' => NULL, 'icon' => 'bi-hospital'),
-        array('label' => 'Sakai Sambaian', 'url' => NULL, 'icon' => 'bi-chat-dots'),
-        array('label' => 'Ngupi Pai', 'url' => NULL, 'icon' => 'bi-cup-hot'),
+        array('label' => 'Sikam', 'url' => 'https://bpomlampung.net/sikam/', 'icon' => 'bi-globe'),
+        array('label' => 'Tabik pun', 'url' => 'https://sites.google.com/view/indeks-inpeksi/', 'icon' => 'bi-window-desktop'),
+        array('label' => 'Klinik CAPA', 'url' => 'https://bpomlampung.net/klinikcapa/', 'icon' => 'bi-hospital'),
+        array('label' => 'Sakai Sambaian', 'url' => 'https://sites.google.com/view/klinik-capa/sakai-sambaian', 'icon' => 'bi-chat-dots'),
+        array('label' => 'Ngupi Pai', 'url' => 'https://bpomlampung.net/aplikasi-ku/aplikasi/spip', 'icon' => 'bi-cup-hot'),
     );
     foreach ($tiles as $tile):
       $has_url = !empty($tile['url']);

@@ -1,8 +1,8 @@
 <div class="tp-editorial-header">
   <div class="tp-category-eyebrow">Bisnis Proses / Sarana Distribusi</div>
-  <h2 class="tp-editorial-title">Distribusi Pangan</h2>
+  <h2 class="tp-editorial-title">Sardis Pangan 2026</h2>
   <p class="tp-editorial-lead">
-    Catatan bukti inspeksi dan penyimpanan tautan Distribusi Pangan.
+    Sardis pangan meliputi sarana distribusi tradisional, sarana distribusi modern dan Distributor Pangan
   </p>
 </div>
 
@@ -10,11 +10,11 @@
 <div class="tp-panel">
   <h3 class="tp-panel-title">Input Data Distribusi Pangan</h3>
   <div class="d-flex flex-wrap gap-2">
-    <a href="https://docs.google.com/spreadsheets/d/1EcryuGtzFJ21c_JnSFTVUsXwcZuEcMpM/edit?gid=549911851#gid=549911851" class="btn btn-tp-primary py-2" title="Input Distribusi Pangan 2025">
-      <i class="bi bi-file-earmark-spreadsheet me-1"></i>Input Distribusi Pangan 2025
+    <a href="https://docs.google.com/spreadsheets/d/1EcryuGtzFJ21c_JnSFTVUsXwcZuEcMpM/edit?gid=549911851#gid=549911851" target="_blank" rel="noopener noreferrer" class="btn btn-tp-primary py-2" title="Input Distribusi Pangan 2025">
+      <i class="bi bi-file-earmark-spreadsheet me-1"></i>Sardis Pangan 2025
     </a>
-    <a href="https://docs.google.com/spreadsheets/d/1XAlqDFRNvAuiG23Pn95tfcoKX358NZFI6ivduY64nZg/edit?gid=1960284374#gid=1960284374" class="btn btn-tp-primary py-2" title="Input Distribusi Pangan 2026">
-      <i class="bi bi-file-earmark-spreadsheet me-1"></i>Input Distribusi Pangan 2026
+    <a href="https://docs.google.com/spreadsheets/d/1XAlqDFRNvAuiG23Pn95tfcoKX358NZFI6ivduY64nZg/edit?gid=1960284374#gid=1960284374" target="_blank" rel="noopener noreferrer" class="btn btn-tp-primary py-2" title="Input Distribusi Pangan 2026">
+      <i class="bi bi-file-earmark-spreadsheet me-1"></i>Sardis Pangan 2026
     </a>
   </div>
 </div>

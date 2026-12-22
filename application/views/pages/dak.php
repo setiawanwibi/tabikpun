@@ -1,6 +1,6 @@
 <div class="tp-editorial-header">
   <div class="tp-category-eyebrow">Bisnis Proses / SPPG</div>
-  <h2 class="tp-editorial-title">DAK</h2>
+  <h2 class="tp-editorial-title">Program Pengawalan Dana DAK</h2>
   <p class="tp-editorial-lead">
     Catatan bukti inspeksi dan penyimpanan tautan Dana Alokasi Khusus (DAK).
   </p>

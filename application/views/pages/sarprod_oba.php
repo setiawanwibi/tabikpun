@@ -11,12 +11,12 @@
   <h3 class="tp-panel-title">Input Data Sarprod OBA</h3>
   <div class="row g-2" style="max-width: 560px;">
     <div class="col-sm-6">
-      <a href="https://docs.google.com/spreadsheets/d/1eii4w3pkTo3g6-OhnzyKGl1LDLWT8KIt/edit?gid=2020803916#gid=2020803916" class="btn btn-tp-primary w-100 py-2" title="SARPROD OT 2025">
+      <a href="https://docs.google.com/spreadsheets/d/1eii4w3pkTo3g6-OhnzyKGl1LDLWT8KIt/edit?gid=2020803916#gid=2020803916" target="_blank" rel="noopener noreferrer" class="btn btn-tp-primary w-100 py-2" title="SARPROD OT 2025">
         <i class="bi bi-file-earmark-spreadsheet me-1"></i>INPUT SARPROD OT 2025
       </a>
     </div>
     <div class="col-sm-6">
-      <a href="https://docs.google.com/spreadsheets/d/1iJWWwKn6VUBTZmQ5Eai-PRMTofnWTdu21N_AOXgrehc/edit?gid=2020803916#gid=2020803916" class="btn btn-tp-primary w-100 py-2" title="SARPROD OT 2026">
+      <a href="https://docs.google.com/spreadsheets/d/1iJWWwKn6VUBTZmQ5Eai-PRMTofnWTdu21N_AOXgrehc/edit?gid=2020803916#gid=2020803916" target="_blank" rel="noopener noreferrer" class="btn btn-tp-primary w-100 py-2" title="SARPROD OT 2026">
         <i class="bi bi-file-earmark-spreadsheet me-1"></i>INPUT SARPROD OBA 2026
       </a>
     </div>

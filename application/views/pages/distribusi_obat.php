@@ -10,10 +10,10 @@
 <div class="tp-panel">
   <h3 class="tp-panel-title">Input Data Distribusi Produk Farmasi</h3>
   <div class="d-flex flex-wrap gap-2">
-    <a href="https://docs.google.com/spreadsheets/d/1EcryuGtzFJ21c_JnSFTVUsXwcZuEcMpM/edit?gid=549911851#gid=549911851" class="btn btn-tp-primary py-2" title="Input Distribusi Farmasi 2025">
+    <a href="https://docs.google.com/spreadsheets/d/1EcryuGtzFJ21c_JnSFTVUsXwcZuEcMpM/edit?gid=549911851#gid=549911851" target="_blank" rel="noopener noreferrer" class="btn btn-tp-primary py-2" title="Input Distribusi Farmasi 2025">
       <i class="bi bi-file-earmark-spreadsheet me-1"></i>Input Distribusi Farmasi 2025
     </a>
-    <a href="https://docs.google.com/spreadsheets/d/1dk2sC8_NTb-TGPl_TuYRUHWa2HiNJZiDkGKqPz1-Fx8/edit?gid=1002953587#gid=1002953587" class="btn btn-tp-primary py-2" title="Input Distribusi Farmasi 2026">
+    <a href="https://docs.google.com/spreadsheets/d/1dk2sC8_NTb-TGPl_TuYRUHWa2HiNJZiDkGKqPz1-Fx8/edit?gid=1002953587#gid=1002953587" target="_blank" rel="noopener noreferrer" class="btn btn-tp-primary py-2" title="Input Distribusi Farmasi 2026">
       <i class="bi bi-file-earmark-spreadsheet me-1"></i>Input Distribusi Farmasi 2026
     </a>
   </div>

@@ -12,8 +12,8 @@
   <div class="d-flex flex-wrap gap-2">
     <?php
     $actions = array(
-        array('label' => 'SOP Review', 'url' => NULL),
-        array('label' => 'Risk Register Review', 'url' => NULL),
+        array('label' => 'SOP Review', 'url' => 'https://drive.google.com/drive/folders/1xeRcBhAmjBdJUwB-a0dNC9b_zV-hPMxY'),
+        array('label' => 'Risk Register Review', 'url' => 'https://drive.google.com/drive/folders/1xeRcBhAmjBdJUwB-a0dNC9b_zV-hPMxY'),
     );
     foreach ($actions as $act):
       $has_url = !empty($act['url']);

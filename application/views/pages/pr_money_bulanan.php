@@ -12,7 +12,7 @@
   <div class="d-flex flex-wrap gap-2">
     <?php
     $actions = array(
-        array('label' => 'PPT Monev Bulanan - Sipadupinter', 'url' => NULL),
+        array('label' => 'PPT Monev Bulanan - Sipadupinter', 'url' => 'https://drive.google.com/drive/folders/1X_W6_1O5S-S_2FjgzcfwT2rlA93_3I8F'),
     );
     foreach ($actions as $act):
       $has_url = !empty($act['url']);

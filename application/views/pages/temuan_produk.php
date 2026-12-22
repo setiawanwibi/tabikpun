@@ -1,6 +1,6 @@
 <div class="tp-editorial-header">
   <div class="tp-category-eyebrow">Bisnis Proses / Sampling, Uji &amp; Monev TMS</div>
-  <h2 class="tp-editorial-title">Temuan Produk</h2>
+  <h2 class="tp-editorial-title">Temuan Produk Obat dan Makanan</h2>
   <p class="tp-editorial-lead">
     Catatan bukti inspeksi dan penyimpanan tautan Temuan Produk.
   </p>
@@ -12,7 +12,7 @@
   <div class="d-flex flex-wrap gap-2">
     <?php
     $actions = array(
-        array('label' => 'Buka Spreadsheet', 'url' => 'https://docs.google.com/spreadsheets/d/17EPLfgMAEzaIhEQldAMdIKoFRyTLKwr0uMeQWDQxNYo/edit?gid=0#gid=0'),
+        array('label' => 'Input Temuan Produk', 'url' => 'https://docs.google.com/spreadsheets/d/17EPLfgMAEzaIhEQldAMdIKoFRyTLKwr0uMeQWDQxNYo/edit?gid=0#gid=0'),
     );
     foreach ($actions as $act):
       $has_url = !empty($act['url']);

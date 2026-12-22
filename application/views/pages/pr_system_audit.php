@@ -1,6 +1,6 @@
 <div class="tp-editorial-header">
   <div class="tp-category-eyebrow">Program Review</div>
-  <h2 class="tp-editorial-title">System Audit</h2>
+  <h2 class="tp-editorial-title">Audit Sistem Manajemen POM Terintegrasi</h2>
   <p class="tp-editorial-lead">
     Informasi dan tautan Google Spreadsheet System Audit.
   </p>
@@ -12,9 +12,7 @@
   <div class="d-flex flex-wrap gap-2">
     <?php
     $actions = array(
-        // Tambahkan tombol utama di sini, contoh:
-        // array('label' => 'Buka Spreadsheet', 'url' => 'https://...'),
-        array('label' => 'Buka Spreadsheet', 'url' => NULL),
+        array('label' => 'Daduk Pra Audit 2026', 'url' => 'https://drive.google.com/drive/folders/16EXxOEFhoaBXmG227I0K3wEd0g4Wvmub'),
     );
     foreach ($actions as $act):
       $has_url = !empty($act['url']);

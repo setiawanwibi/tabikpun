@@ -14,39 +14,34 @@
 
       <ul class="list-group list-group-flush mb-4" style="font-size: 14px;">
         <li class="list-group-item px-0 py-2">
-          <a href="https://docs.google.com/spreadsheets/d/1kujHZFBSU2yYqmCgcQ5Bv-ikCl7uCEQf/edit?gid=1566005080#gid=1566005080" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="POA Balai 2026">POA Balai 2026</a>
+          <a href="https://docs.google.com/spreadsheets/d/1kujHZFBSU2yYqmCgcQ5Bv-ikCl7uCEQf/edit?gid=1566005080#gid=1566005080" target="_blank" rel="noopener noreferrer" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="POA Balai 2026">POA Balai 2026</a>
           sedangkan
-          <a href="https://docs.google.com/spreadsheets/d/1-HpjhqW9WhmumYLK7ODr3AvHT27vgrqOCTE9A0nQRnQ/edit?gid=1259627207#gid=1259627207" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="Target Renkeu">target dari Renkeu</a>
+          <a href="https://docs.google.com/spreadsheets/d/1-HpjhqW9WhmumYLK7ODr3AvHT27vgrqOCTE9A0nQRnQ/edit?gid=1259627207#gid=1259627207" target="_blank" rel="noopener noreferrer" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="Target Renkeu">target dari Renkeu</a>
           dan target
-          <a href="https://docs.google.com/spreadsheets/d/1sG2hdeS0Y-aylpePufl5GkBrFiw_iM5U/edit?gid=83920080#gid=83920080" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="Usulan RO">usulan RO 2026</a>
+          <a href="https://docs.google.com/spreadsheets/d/1sG2hdeS0Y-aylpePufl5GkBrFiw_iM5U/edit?gid=83920080#gid=83920080" target="_blank" rel="noopener noreferrer" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="Usulan RO">usulan RO 2026</a>
         </li>
         <li class="list-group-item px-0 py-2">
-          <a href="https://drive.google.com/file/d/1dyNLVqMUL9XkilzL5P67YE5nlIfrtHnq/view" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="PK 2026">PK 2026</a>,
-          <a href="https://drive.google.com/file/d/1jZ47wkJLSAkv29H8DlhYcQ_QSQVmsuix/view" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="RAPK 2026">RAPK 2026</a>,
+          <a href="https://drive.google.com/file/d/1dyNLVqMUL9XkilzL5P67YE5nlIfrtHnq/view" target="_blank" rel="noopener noreferrer" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="PK 2026">PK 2026</a>,
+          <a href="https://drive.google.com/file/d/1jZ47wkJLSAkv29H8DlhYcQ_QSQVmsuix/view" target="_blank" rel="noopener noreferrer" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="RAPK 2026">RAPK 2026</a>,
           Target 2026 setelah
-          <a href="https://docs.google.com/spreadsheets/d/1-HpjhqW9WhmumYLK7ODr3AvHT27vgrqOCTE9A0nQRnQ/edit?gid=712425466#gid=712425466" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="Desk Penyesuaian Target UPT 2026">revisi</a>
+          <a href="https://docs.google.com/spreadsheets/d/1-HpjhqW9WhmumYLK7ODr3AvHT27vgrqOCTE9A0nQRnQ/edit?gid=712425466#gid=712425466" target="_blank" rel="noopener noreferrer" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="Desk Penyesuaian Target UPT 2026">revisi</a>
         </li>
         <li class="list-group-item px-0 py-2">
-          <a href="https://docs.google.com/spreadsheets/d/1cH_vwdqXXB4wWSDVxIZNwKsJT9PEEG28/edit?gid=472973887#gid=472973887" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="Fortifikasi">Fortifikasi</a>
+          <a href="https://docs.google.com/spreadsheets/d/1cH_vwdqXXB4wWSDVxIZNwKsJT9PEEG28/edit?gid=472973887#gid=472973887" target="_blank" rel="noopener noreferrer" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="Fortifikasi">Fortifikasi</a>
         </li>
         <li class="list-group-item px-0 py-2">
           Target RO
-          <a href="https://docs.google.com/spreadsheets/d/1cpLFmq3AbMoSYDjO3l2mEY-gyTSH_az9/edit?gid=429178906#gid=429178906" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="2026 (Renlak)">2026 (Renlak)</a>
+          <a href="https://docs.google.com/spreadsheets/d/1cpLFmq3AbMoSYDjO3l2mEY-gyTSH_az9/edit?gid=429178906#gid=429178906" target="_blank" rel="noopener noreferrer" class="text-decoration-none fw-medium" style="color: var(--tp-magenta);" title="2026 (Renlak)">2026 (Renlak)</a>
         </li>
       </ul>
 
       <div class="d-grid gap-2">
-        <a href="https://docs.google.com/spreadsheets/d/1yxIxZaYPiBxbGow3EiI3be7CCPmiXenWKQ1kBYJ8FNk/edit?gid=0#gid=0" class="btn btn-tp-primary py-2" title="Renlak Harian">
+        <a href="https://docs.google.com/spreadsheets/d/1yxIxZaYPiBxbGow3EiI3be7CCPmiXenWKQ1kBYJ8FNk/edit?gid=0#gid=0" target="_blank" rel="noopener noreferrer" class="btn btn-tp-primary py-2" title="Renlak Harian">
           <i class="bi bi-file-earmark-spreadsheet me-2"></i>Renlak Harian
         </a>
-        <a href="https://drive.google.com/drive/folders/1FwI9mE_9QABS3l9DLVyedElZuqGmFMjx" class="btn btn-tp-primary py-2" title="Renlak Jangka Panjang">
+        <a href="https://drive.google.com/drive/folders/1FwI9mE_9QABS3l9DLVyedElZuqGmFMjx" target="_blank" rel="noopener noreferrer" class="btn btn-tp-primary py-2" title="Renlak Jangka Panjang">
           <i class="bi bi-file-earmark-spreadsheet me-2"></i>Renlak Jangka Panjang
         </a>
-      </div>
-
-      <div class="tp-migration-notice mt-3">
-        <strong><i class="bi bi-info-circle me-1"></i> Catatan Migrasi URL:</strong>
-        Tautan di atas sudah mengikuti struktur 100% halaman Renlak asli. Silakan tempelkan URL Google Spreadsheet masing-masing jika sudah siap.
       </div>
     </div>
   </div>

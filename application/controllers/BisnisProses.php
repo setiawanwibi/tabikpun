@@ -3,6 +3,15 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 
 class BisnisProses extends Auth_Controller
 {
+    public function index()
+    {
+        $this->render_portal('pages/bp_index', array(
+            'page_title'  => 'Bisnis Proses',
+            'active_menu' => 'bisnis-proses',
+            'breadcrumb'  => array('Bisnis Proses'),
+        ));
+    }
+
     public function sarana_distribusi()
     {
         $this->render_portal('pages/sarana_distribusi', array(

@@ -34,6 +34,32 @@
   </div>
 </div>
 
+<!-- Sistem Mutu ISO 37001 -->
+<div class="tp-panel">
+  <h3 class="tp-panel-title">Sistem Mutu ISO 37001</h3>
+  <div class="row g-2">
+    <?php
+    $iso37001_tiles = array(
+        array('label' => 'Dapat diakses melalui INTEGRITAS BBPOM', 'url' => 'https://sites.google.com/mti.gadjahmada.edu/integritas-bbpomlampung/', 'icon' => 'bi-shield-check'),
+    );
+    foreach ($iso37001_tiles as $tile):
+      $has_url = !empty($tile['url']);
+    ?>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <a
+          href="<?= $has_url ? html_escape($tile['url']) : '#' ?>"
+          <?= $has_url ? 'target="_blank" rel="noopener noreferrer"' : 'title="Menunggu URL Google Sites"' ?>
+          class="tp-tile-btn"
+        >
+          <span class="tp-tile-icon"><i class="bi <?= html_escape($tile['icon']) ?>"></i></span>
+          <span class="tp-tile-label"><?= html_escape($tile['label']) ?></span>
+          <i class="bi <?= $has_url ? 'bi-box-arrow-up-right' : 'bi-chevron-right' ?> tp-tile-arrow"></i>
+        </a>
+      </div>
+    <?php endforeach; ?>
+  </div>
+</div>
+
 <style>
   .tp-tile-btn {
     display: flex;

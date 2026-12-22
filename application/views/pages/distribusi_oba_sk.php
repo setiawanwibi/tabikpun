@@ -10,11 +10,11 @@
 <div class="tp-panel">
   <h3 class="tp-panel-title">Input Data Distribusi OBA &amp; SK</h3>
   <div class="d-flex flex-wrap gap-2">
-    <a href="https://docs.google.com/spreadsheets/d/1EcryuGtzFJ21c_JnSFTVUsXwcZuEcMpM/edit?gid=549911851#gid=549911851" class="btn btn-tp-primary py-2" title="Input Distribusi OBASK 2025">
-      <i class="bi bi-file-earmark-spreadsheet me-1"></i>Input Distribusi OBA &amp; SK 2025
+    <a href="https://docs.google.com/spreadsheets/d/1EcryuGtzFJ21c_JnSFTVUsXwcZuEcMpM/edit?gid=549911851#gid=549911851" target="_blank" rel="noopener noreferrer" class="btn btn-tp-primary py-2" title="Input Distribusi OBASK 2025">
+      <i class="bi bi-file-earmark-spreadsheet me-1"></i>Distribusi OBA &amp; SK 2025
     </a>
-    <a href="https://docs.google.com/spreadsheets/d/1e-TpRsVWKrAqHKZIm7Q08fXWRNSB7S6rYJqfhxc2GfA/edit?gid=1218342586#gid=1218342586" class="btn btn-tp-primary py-2" title="Input Distribusi OBASK 2026">
-      <i class="bi bi-file-earmark-spreadsheet me-1"></i>Input Distribusi OBA &amp; SK 2026
+    <a href="https://docs.google.com/spreadsheets/d/1e-TpRsVWKrAqHKZIm7Q08fXWRNSB7S6rYJqfhxc2GfA/edit?gid=1218342586#gid=1218342586" target="_blank" rel="noopener noreferrer" class="btn btn-tp-primary py-2" title="Input Distribusi OBASK 2026">
+      <i class="bi bi-file-earmark-spreadsheet me-1"></i>Distribusi OBA &amp; SK 2026
     </a>
   </div>
 </div>
